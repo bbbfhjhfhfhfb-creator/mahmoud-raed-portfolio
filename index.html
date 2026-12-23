@@ -18,6 +18,9 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <!-- شريط تقدم القراءة -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
   <!-- خلفية زخرفية هندسية مستوحاة من الشهادة -->
   <div class="ambient-bg" aria-hidden="true">
     <div class="ambient-glow ambient-glow-top"></div>
@@ -106,6 +109,11 @@
 
           <h1 class="hero-title">محمود رائد</h1>
 
+          <div class="hero-specialty" aria-live="off">
+            <span class="hero-specialty-prefix">متخصص في</span>
+            <span class="specialty-rotator" id="specialty-rotator">تطوير تطبيقات فلاتر</span>
+          </div>
+
           <p class="hero-subtitle">
             أبني تطبيقات هواتف ذكية تجمع بين سرعة الأداء وجمال الواجهات العربية، وأدمج قدرات
             الذكاء الاصطناعي لتحويل الأفكار الطموحة إلى تجارب رقمية عملية ومؤثرة.
@@ -120,6 +128,51 @@
             </a>
             <a href="#contact" class="btn btn-secondary" id="hero-contact-btn">
               <span>تواصل معي</span>
+            </a>
+          </div>
+
+          <!-- روابط الحسابات الرسمية -->
+          <div class="hero-socials" aria-label="حسابات التواصل الاجتماعي">
+            <span class="hero-socials-label">تابعني:</span>
+            <a
+              href="https://www.instagram.com/bbbfhjhfhfhfb?evlk=MWxrM25yNGR4OHE4Mg=="
+              target="_blank"
+              rel="noopener noreferrer"
+              class="hero-social-pill is-instagram"
+              aria-label="حساب إنستغرام محمود رائد"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="0.9" fill="currentColor" stroke="none" />
+              </svg>
+              <span>إنستغرام</span>
+            </a>
+            <a
+              href="https://youtube.com/@bbbfhjhfhfhfb?si=2YgX1raIjG0UiDjQ"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="hero-social-pill is-youtube"
+              aria-label="قناة يوتيوب محمود رائد"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                <rect x="2.5" y="5" width="19" height="14" rx="4" />
+                <path d="M10 9.5l5 2.5-5 2.5v-5z" fill="currentColor" stroke="none" />
+              </svg>
+              <span>يوتيوب</span>
+            </a>
+            <a
+              href="https://www.tiktok.com/@s_s_akkj?_r=1&_t=ZS-9CTR6FJBJ7U"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="hero-social-pill is-tiktok"
+              aria-label="حساب تيك توك محمود رائد"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                <path d="M14 4v10.2a3.3 3.3 0 1 1-2.6-3.22" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M14 4c.6 2.5 2.4 4.3 5 4.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>تيك توك</span>
             </a>
           </div>
 
@@ -143,7 +196,24 @@
 
         <div class="hero-visual reveal reveal-delay-1">
           <div class="portrait-frame">
+            <div class="portrait-glow" aria-hidden="true"></div>
             <div class="portrait-ring" aria-hidden="true"></div>
+
+            <div class="floating-chip floating-chip-score" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2l2.9 5.9L21 8.8l-4.5 4.4 1.1 6.3L12 16.5l-5.6 3 1.1-6.3L3 8.8l6.1-.9L12 2z" stroke-linejoin="round" />
+              </svg>
+              <span>تقييم التميز 98</span>
+            </div>
+
+            <div class="floating-chip floating-chip-stack" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14.5 3L5 12.5l3 3L20.5 3h-6z" stroke-linejoin="round" />
+                <path d="M10.5 18L14 21.5h6l-6.5-6.5L10.5 18z" stroke-linejoin="round" />
+              </svg>
+              <span>فلاتر والذكاء الاصطناعي</span>
+            </div>
+
             <div class="portrait-card">
               <img
                 src="assets/mahmoud-profile.jpg"
@@ -265,7 +335,10 @@
                   <path d="M9.5 7.5h5M9.5 11h3" stroke-linecap="round" />
                 </svg>
               </div>
-              <span class="skill-percent">94%</span>
+              <div class="skill-head-meta">
+                <span class="skill-index">01</span>
+                <span class="skill-percent">94%</span>
+              </div>
             </div>
             <h3>تطوير تطبيقات الهواتف</h3>
             <p>بناء تطبيقات متكاملة تعمل بكفاءة عالية على مختلف الأجهزة مع مراعاة سرعة الأداء وتنظيم الشيفرة البرمجية.</p>
@@ -282,7 +355,10 @@
                   <path d="M10.5 18L14 21.5h6l-6.5-6.5L10.5 18z" stroke-linejoin="round" />
                 </svg>
               </div>
-              <span class="skill-percent">95%</span>
+              <div class="skill-head-meta">
+                <span class="skill-index">02</span>
+                <span class="skill-percent">95%</span>
+              </div>
             </div>
             <h3>فلاتر</h3>
             <p>تطوير واجهات مرنة وجذابة عبر إطار العمل فلاتر، وبناء مكونات قابلة لإعادة الاستخدام مع انتقالات انسيابية.</p>
@@ -300,7 +376,10 @@
                   <path d="M14 4l-4 16" stroke-linecap="round" />
                 </svg>
               </div>
-              <span class="skill-percent">92%</span>
+              <div class="skill-head-meta">
+                <span class="skill-index">03</span>
+                <span class="skill-percent">92%</span>
+              </div>
             </div>
             <h3>لغة دارت</h3>
             <p>كتابة شيفرة برمجية واضحة ومنظمة باستخدام البرمجة كائنية التوجه والعمليات غير المتزامنة وإدارة الحالة.</p>
@@ -317,7 +396,10 @@
                   <path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.2 2.2M16.2 16.2l2.2 2.2M18.4 5.6l-2.2 2.2M7.8 16.2l-2.2 2.2" stroke-linecap="round" />
                 </svg>
               </div>
-              <span class="skill-percent">89%</span>
+              <div class="skill-head-meta">
+                <span class="skill-index">04</span>
+                <span class="skill-percent">89%</span>
+              </div>
             </div>
             <h3>الذكاء الاصطناعي</h3>
             <p>دمج تقنيات الذكاء الاصطناعي والنماذج الذكية داخل تطبيقات الهواتف لتحليل البيانات وتقديم اقتراحات تفاعلية.</p>
@@ -334,7 +416,10 @@
                   <path d="M3 9h18M9 9v11" />
                 </svg>
               </div>
-              <span class="skill-percent">90%</span>
+              <div class="skill-head-meta">
+                <span class="skill-index">05</span>
+                <span class="skill-percent">90%</span>
+              </div>
             </div>
             <h3>تصميم واجهات المستخدم</h3>
             <p>بناء واجهات أنيقة ومتناسقة تراعي التباين اللوني والتسلسل البصري وتوفر تجربة مريحة وسهلة الاستخدام.</p>
@@ -351,7 +436,10 @@
                   <path d="M12 3a6 6 0 0 0-3.5 10.9c.7.5 1 1.2 1 2.1h5c0-.9.3-1.6 1-2.1A6 6 0 0 0 12 3z" stroke-linejoin="round" />
                 </svg>
               </div>
-              <span class="skill-percent">93%</span>
+              <div class="skill-head-meta">
+                <span class="skill-index">06</span>
+                <span class="skill-percent">93%</span>
+              </div>
             </div>
             <h3>حل المشكلات البرمجية</h3>
             <p>تفكيك التحديات التقنية إلى خطوات واضحة، وتحليل الأسباب الجذرية للأخطاء والوصول إلى حلول فعالة ومستدامة.</p>
@@ -511,6 +599,7 @@
                 width="1344"
                 height="756"
               />
+              <span class="project-media-badge">فلاتر وذكاء اصطناعي</span>
             </div>
             <div class="project-body">
               <h3>مساعد دراسي ذكي</h3>
@@ -523,16 +612,18 @@
                 <span class="tag">دارت</span>
                 <span class="tag">الذكاء الاصطناعي</span>
               </div>
-              <button
-                type="button"
-                class="project-detail-btn"
-                data-project="study"
-              >
-                <span>عرض التفاصيل</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <path d="M19 12H5M12 5l-7 7 7 7" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
-              </button>
+              <div class="project-footer">
+                <button
+                  type="button"
+                  class="project-detail-btn"
+                  data-project="study"
+                >
+                  <span>عرض التفاصيل</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M19 12H5M12 5l-7 7 7 7" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </button>
+              </div>
             </div>
           </article>
 
@@ -545,6 +636,7 @@
                 width="1344"
                 height="756"
               />
+              <span class="project-media-badge">واجهات وتصميم</span>
             </div>
             <div class="project-body">
               <h3>راصد الصحة واللياقة</h3>
@@ -557,16 +649,18 @@
                 <span class="tag">تصميم واجهات</span>
                 <span class="tag">قواعد بيانات</span>
               </div>
-              <button
-                type="button"
-                class="project-detail-btn"
-                data-project="health"
-              >
-                <span>عرض التفاصيل</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <path d="M19 12H5M12 5l-7 7 7 7" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
-              </button>
+              <div class="project-footer">
+                <button
+                  type="button"
+                  class="project-detail-btn"
+                  data-project="health"
+                >
+                  <span>عرض التفاصيل</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M19 12H5M12 5l-7 7 7 7" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </button>
+              </div>
             </div>
           </article>
 
@@ -579,6 +673,7 @@
                 width="1344"
                 height="756"
               />
+              <span class="project-media-badge">معالجة اللغة</span>
             </div>
             <div class="project-body">
               <h3>محلل وقارئ النصوص الذكي</h3>
@@ -591,16 +686,18 @@
                 <span class="tag">فلاتر</span>
                 <span class="tag">معالجة اللغة</span>
               </div>
-              <button
-                type="button"
-                class="project-detail-btn"
-                data-project="analyzer"
-              >
-                <span>عرض التفاصيل</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <path d="M19 12H5M12 5l-7 7 7 7" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
-              </button>
+              <div class="project-footer">
+                <button
+                  type="button"
+                  class="project-detail-btn"
+                  data-project="analyzer"
+                >
+                  <span>عرض التفاصيل</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M19 12H5M12 5l-7 7 7 7" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </button>
+              </div>
             </div>
           </article>
 
@@ -613,6 +710,7 @@
                 width="1344"
                 height="756"
               />
+              <span class="project-media-badge">إنتاجية وتنظيم</span>
             </div>
             <div class="project-body">
               <h3>مدير المهام والأولويات</h3>
@@ -625,16 +723,18 @@
                 <span class="tag">تصميم واجهات</span>
                 <span class="tag">إدارة الحالة</span>
               </div>
-              <button
-                type="button"
-                class="project-detail-btn"
-                data-project="tasks"
-              >
-                <span>عرض التفاصيل</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <path d="M19 12H5M12 5l-7 7 7 7" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
-              </button>
+              <div class="project-footer">
+                <button
+                  type="button"
+                  class="project-detail-btn"
+                  data-project="tasks"
+                >
+                  <span>عرض التفاصيل</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M19 12H5M12 5l-7 7 7 7" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </button>
+              </div>
             </div>
           </article>
         </div>
@@ -656,33 +756,36 @@
           </p>
         </div>
 
-        <div class="goals-grid">
-          <article class="goal-card glass-surface reveal">
-            <span class="goal-number">01</span>
-            <h3>الاحتراف الهندسي</h3>
-            <p>
-              ترسيخ الممارسات الهندسية المتقدمة في تطوير تطبيقات فلاتر ولغة دارت، وبناء بنية
-              برمجية نظيفة قابلة للتوسع والصيانة طويلة الأمد.
-            </p>
-          </article>
+        <div class="goals-timeline">
+          <div class="goals-timeline-track" aria-hidden="true"></div>
+          <div class="goals-grid">
+            <article class="goal-card glass-surface reveal">
+              <span class="goal-node" aria-hidden="true">01</span>
+              <h3>الاحتراف الهندسي</h3>
+              <p>
+                ترسيخ الممارسات الهندسية المتقدمة في تطوير تطبيقات فلاتر ولغة دارت، وبناء بنية
+                برمجية نظيفة قابلة للتوسع والصيانة طويلة الأمد.
+              </p>
+            </article>
 
-          <article class="goal-card glass-surface reveal reveal-delay-1">
-            <span class="goal-number">02</span>
-            <h3>ابتكار تطبيقات ذكية</h3>
-            <p>
-              تصميم وإطلاق تطبيقات عربية عملية توظف الذكاء الاصطناعي في التعليم والإنتاجية
-              وتبسيط المهام اليومية بأسلوب ذكي وممتع.
-            </p>
-          </article>
+            <article class="goal-card glass-surface reveal reveal-delay-1">
+              <span class="goal-node" aria-hidden="true">02</span>
+              <h3>ابتكار تطبيقات ذكية</h3>
+              <p>
+                تصميم وإطلاق تطبيقات عربية عملية توظف الذكاء الاصطناعي في التعليم والإنتاجية
+                وتبسيط المهام اليومية بأسلوب ذكي وممتع.
+              </p>
+            </article>
 
-          <article class="goal-card glass-surface reveal reveal-delay-2">
-            <span class="goal-number">03</span>
-            <h3>صناعة أثر مجتمعي</h3>
-            <p>
-              المشاركة في بناء مشاريع تقنية ذات قيمة ملموسة، ومواصلة التعلّم ومشاركة المعرفة مع
-              مجتمع المطوّرين العرب.
-            </p>
-          </article>
+            <article class="goal-card glass-surface reveal reveal-delay-2">
+              <span class="goal-node" aria-hidden="true">03</span>
+              <h3>صناعة أثر مجتمعي</h3>
+              <p>
+                المشاركة في بناء مشاريع تقنية ذات قيمة ملموسة، ومواصلة التعلّم ومشاركة المعرفة مع
+                مجتمع المطوّرين العرب.
+              </p>
+            </article>
+          </div>
         </div>
       </div>
     </section>
@@ -698,86 +801,176 @@
             </div>
             <h2 class="section-title">تواصل معي</h2>
             <p class="contact-lead">
-              هل لديك فكرة تطبيق مبتكرة أو فرصة تعاون أو ترغب في مناقشة مشروع يجمع بين فلاتر
-              والذكاء الاصطناعي؟ يسعدني التواصل معك.
+              هل لديك فكرة تطبيق مبتكرة أو فرصة تعاون أو ترغب في متابعة أحدث أعمالي في فلاتر
+              والذكاء الاصطناعي؟ يمكنك الوصول إليّ مباشرة عبر حساباتي الرسمية أو إرسال رسالة هنا.
             </p>
 
-            <div class="social-grid">
-              <a href="#contact-form" class="social-btn" data-channel="البريد الإلكتروني">
-                <span class="social-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                    <rect x="3" y="5" width="18" height="14" rx="2.5" />
-                    <path d="M3.5 6.5l8.5 6 8.5-6" stroke-linecap="round" stroke-linejoin="round" />
-                  </svg>
-                </span>
-                <span class="social-text">
-                  <strong>البريد الإلكتروني</strong>
-                  <small>راسلني مباشرة</small>
-                </span>
-              </a>
+            <div class="accounts-list">
+              <!-- إنستغرام -->
+              <div class="account-card glass-surface is-instagram">
+                <a
+                  href="https://www.instagram.com/bbbfhjhfhfhfb?evlk=MWxrM25yNGR4OHE4Mg=="
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="account-link"
+                  aria-label="فتح حساب إنستغرام محمود رائد في نافذة جديدة"
+                >
+                  <span class="account-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                      <rect x="3" y="3" width="18" height="18" rx="5" />
+                      <circle cx="12" cy="12" r="4" />
+                      <circle cx="17.5" cy="6.5" r="0.9" fill="currentColor" stroke="none" />
+                    </svg>
+                  </span>
+                  <span class="account-text">
+                    <strong>إنستغرام</strong>
+                    <small>أحدث الأعمال والمنشورات التقنية</small>
+                  </span>
+                </a>
+                <div class="account-actions">
+                  <button
+                    type="button"
+                    class="icon-action-btn"
+                    data-copy-url="https://www.instagram.com/bbbfhjhfhfhfb?evlk=MWxrM25yNGR4OHE4Mg=="
+                    data-copy-label="إنستغرام"
+                    aria-label="نسخ رابط إنستغرام"
+                    title="نسخ الرابط"
+                  >
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                      <rect x="9" y="9" width="12" height="12" rx="2.2" />
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" stroke-linecap="round" />
+                    </svg>
+                  </button>
+                  <a
+                    href="https://www.instagram.com/bbbfhjhfhfhfb?evlk=MWxrM25yNGR4OHE4Mg=="
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="visit-badge"
+                  >
+                    <span>زيارة</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M7 17L17 7M17 7H8M17 7v9" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
 
-              <a href="#contact-form" class="social-btn" data-channel="واتساب">
-                <span class="social-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                    <path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5z" stroke-linejoin="round" />
-                  </svg>
-                </span>
-                <span class="social-text">
-                  <strong>واتساب</strong>
-                  <small>محادثة فورية</small>
-                </span>
-              </a>
+              <!-- يوتيوب -->
+              <div class="account-card glass-surface is-youtube">
+                <a
+                  href="https://youtube.com/@bbbfhjhfhfhfb?si=2YgX1raIjG0UiDjQ"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="account-link"
+                  aria-label="فتح قناة يوتيوب محمود رائد في نافذة جديدة"
+                >
+                  <span class="account-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                      <rect x="2.5" y="5" width="19" height="14" rx="4" />
+                      <path d="M10 9.5l5 2.5-5 2.5v-5z" fill="currentColor" stroke="none" />
+                    </svg>
+                  </span>
+                  <span class="account-text">
+                    <strong>يوتيوب</strong>
+                    <small>شروحات وعروض فلاتر والذكاء الاصطناعي</small>
+                  </span>
+                </a>
+                <div class="account-actions">
+                  <button
+                    type="button"
+                    class="icon-action-btn"
+                    data-copy-url="https://youtube.com/@bbbfhjhfhfhfb?si=2YgX1raIjG0UiDjQ"
+                    data-copy-label="يوتيوب"
+                    aria-label="نسخ رابط يوتيوب"
+                    title="نسخ الرابط"
+                  >
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                      <rect x="9" y="9" width="12" height="12" rx="2.2" />
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" stroke-linecap="round" />
+                    </svg>
+                  </button>
+                  <a
+                    href="https://youtube.com/@bbbfhjhfhfhfb?si=2YgX1raIjG0UiDjQ"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="visit-badge"
+                  >
+                    <span>زيارة</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M7 17L17 7M17 7H8M17 7v9" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
 
-              <a href="#contact-form" class="social-btn" data-channel="تيليجرام">
-                <span class="social-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                    <path d="M21 4L3 11l6.5 2.5L18 7l-5.5 8L19 20l2-16z" stroke-linejoin="round" />
-                  </svg>
-                </span>
-                <span class="social-text">
-                  <strong>تيليجرام</strong>
-                  <small>تواصل سريع</small>
-                </span>
-              </a>
+              <!-- تيك توك -->
+              <div class="account-card glass-surface is-tiktok">
+                <a
+                  href="https://www.tiktok.com/@s_s_akkj?_r=1&_t=ZS-9CTR6FJBJ7U"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="account-link"
+                  aria-label="فتح حساب تيك توك محمود رائد في نافذة جديدة"
+                >
+                  <span class="account-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                      <path d="M14 4v10.2a3.3 3.3 0 1 1-2.6-3.22" stroke-linecap="round" stroke-linejoin="round" />
+                      <path d="M14 4c.6 2.5 2.4 4.3 5 4.6" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </span>
+                  <span class="account-text">
+                    <strong>تيك توك</strong>
+                    <small>مقاطع قصيرة وأفكار برمجية سريعة</small>
+                  </span>
+                </a>
+                <div class="account-actions">
+                  <button
+                    type="button"
+                    class="icon-action-btn"
+                    data-copy-url="https://www.tiktok.com/@s_s_akkj?_r=1&_t=ZS-9CTR6FJBJ7U"
+                    data-copy-label="تيك توك"
+                    aria-label="نسخ رابط تيك توك"
+                    title="نسخ الرابط"
+                  >
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                      <rect x="9" y="9" width="12" height="12" rx="2.2" />
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" stroke-linecap="round" />
+                    </svg>
+                  </button>
+                  <a
+                    href="https://www.tiktok.com/@s_s_akkj?_r=1&_t=ZS-9CTR6FJBJ7U"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="visit-badge"
+                  >
+                    <span>زيارة</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M7 17L17 7M17 7H8M17 7v9" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
 
-              <a href="#contact-form" class="social-btn" data-channel="جيت هب">
-                <span class="social-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                    <path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21" stroke-linecap="round" stroke-linejoin="round" />
-                  </svg>
-                </span>
-                <span class="social-text">
-                  <strong>جيت هب</strong>
-                  <small>المستودعات البرمجية</small>
-                </span>
-              </a>
-
-              <a href="#contact-form" class="social-btn" data-channel="لينكد إن">
-                <span class="social-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                    <rect x="3" y="3" width="18" height="18" rx="3" />
-                    <path d="M8 11v5M8 8v.01M12 16v-5c0-1.1.9-2 2-2s2 .9 2 2v5" stroke-linecap="round" />
-                  </svg>
-                </span>
-                <span class="social-text">
-                  <strong>لينكد إن</strong>
-                  <small>الحساب المهني</small>
-                </span>
-              </a>
-
-              <a href="#contact-form" class="social-btn" data-channel="إنستغرام">
-                <span class="social-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                    <rect x="3" y="3" width="18" height="18" rx="5" />
-                    <circle cx="12" cy="12" r="4" />
-                    <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none" />
-                  </svg>
-                </span>
-                <span class="social-text">
-                  <strong>إنستغرام</strong>
-                  <small>أحدث الأعمال</small>
-                </span>
-              </a>
+              <!-- مراسلة مباشرة عبر النموذج -->
+              <div class="account-card glass-surface is-direct">
+                <a href="#sender-name" class="account-link">
+                  <span class="account-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                      <rect x="3" y="5" width="18" height="14" rx="2.5" />
+                      <path d="M3.5 6.5l8.5 6 8.5-6" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </span>
+                  <span class="account-text">
+                    <strong>رسالة مباشرة</strong>
+                    <small>اكتب تفاصيل مشروعك في النموذج الجانبي</small>
+                  </span>
+                </a>
+                <div class="account-actions">
+                  <a href="#sender-name" class="visit-badge">
+                    <span>اكتب الآن</span>
+                  </a>
+                </div>
+              </div>
             </div>
           </div>
 
@@ -842,6 +1035,50 @@
         <span class="brand-mark brand-mark-sm" aria-hidden="true">م</span>
         <span>محمود رائد — جميع الحقوق محفوظة © 2026</span>
       </div>
+
+      <div class="footer-socials" aria-label="روابط الحسابات في التذييل">
+        <a
+          href="https://www.instagram.com/bbbfhjhfhfhfb?evlk=MWxrM25yNGR4OHE4Mg=="
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-social-link"
+          aria-label="إنستغرام"
+          title="إنستغرام"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5" />
+            <circle cx="12" cy="12" r="4" />
+            <circle cx="17.5" cy="6.5" r="0.9" fill="currentColor" stroke="none" />
+          </svg>
+        </a>
+        <a
+          href="https://youtube.com/@bbbfhjhfhfhfb?si=2YgX1raIjG0UiDjQ"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-social-link"
+          aria-label="يوتيوب"
+          title="يوتيوب"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+            <rect x="2.5" y="5" width="19" height="14" rx="4" />
+            <path d="M10 9.5l5 2.5-5 2.5v-5z" fill="currentColor" stroke="none" />
+          </svg>
+        </a>
+        <a
+          href="https://www.tiktok.com/@s_s_akkj?_r=1&_t=ZS-9CTR6FJBJ7U"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-social-link"
+          aria-label="تيك توك"
+          title="تيك توك"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+            <path d="M14 4v10.2a3.3 3.3 0 1 1-2.6-3.22" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M14 4c.6 2.5 2.4 4.3 5 4.6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+      </div>
+
       <a href="#home" class="back-top-btn" aria-label="العودة إلى أعلى الصفحة">
         <span>إلى الأعلى</span>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">

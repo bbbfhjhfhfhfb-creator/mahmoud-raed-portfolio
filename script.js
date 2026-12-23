@@ -1,10 +1,12 @@
 document.addEventListener("DOMContentLoaded", () => {
   const header = document.getElementById("site-header");
+  const scrollProgress = document.getElementById("scroll-progress");
   const menuToggle = document.getElementById("menu-toggle");
   const mobileDrawer = document.getElementById("mobile-drawer");
   const navLinks = Array.from(document.querySelectorAll(".nav-link, .mobile-nav-link"));
   const sections = Array.from(document.querySelectorAll("main section[id]"));
   const toastEl = document.getElementById("toast");
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   let toastTimer = null;
 
@@ -17,16 +19,57 @@ document.addEventListener("DOMContentLoaded", () => {
     }, 3400);
   }
 
-  // تغيير شفافية الشريط العلوي عند التمرير
-  function updateHeaderState() {
-    if (window.scrollY > 24) {
+  // تغيير شكل الشريط العلوي وتحديث شريط تقدم القراءة
+  function updateScrollUI() {
+    const scrollTop = window.scrollY;
+    if (scrollTop > 28) {
       header.classList.add("scrolled");
     } else {
       header.classList.remove("scrolled");
     }
+
+    if (scrollProgress) {
+      const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+      const ratio = maxScroll > 0 ? Math.min(1, Math.max(0, scrollTop / maxScroll)) : 0;
+      scrollProgress.style.transform = `scaleX(${ratio})`;
+    }
   }
-  updateHeaderState();
-  window.addEventListener("scroll", updateHeaderState, { passive: true });
+  updateScrollUI();
+  window.addEventListener("scroll", updateScrollUI, { passive: true });
+  window.addEventListener("resize", updateScrollUI, { passive: true });
+
+  // إضاءة تفاعلية هادئة تتبع المؤشر داخل البطاقات الزجاجية
+  if (window.matchMedia("(pointer: fine)").matches && !reducedMotion) {
+    document.querySelectorAll(".glass-surface").forEach((card) => {
+      card.addEventListener("pointermove", (e) => {
+        const rect = card.getBoundingClientRect();
+        const x = ((e.clientX - rect.left) / rect.width) * 100;
+        const y = ((e.clientY - rect.top) / rect.height) * 100;
+        card.style.setProperty("--mx", `${x}%`);
+        card.style.setProperty("--my", `${y}%`);
+      });
+    });
+  }
+
+  // تبديل عبارة التخصص في الواجهة الرئيسية
+  const specialtyEl = document.getElementById("specialty-rotator");
+  if (specialtyEl && !reducedMotion) {
+    const phrases = [
+      "تطوير تطبيقات فلاتر",
+      "حلول الذكاء الاصطناعي",
+      "تصميم واجهات عربية أنيقة",
+      "هندسة برمجيات حديثة"
+    ];
+    let idx = 0;
+    setInterval(() => {
+      specialtyEl.classList.add("is-switching");
+      setTimeout(() => {
+        idx = (idx + 1) % phrases.length;
+        specialtyEl.textContent = phrases[idx];
+        specialtyEl.classList.remove("is-switching");
+      }, 320);
+    }, 3200);
+  }
 
   // قائمة الجوال
   function closeMobileMenu() {
@@ -254,15 +297,32 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 
-  // تفاعل أزرار قنوات التواصل
-  document.querySelectorAll(".social-btn").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const channel = btn.getAttribute("data-channel");
-      const subjectInput = document.getElementById("sender-subject");
-      if (subjectInput && !subjectInput.value.trim()) {
-        subjectInput.value = `تواصل عبر ${channel}`;
+  // نسخ رابط الحساب الاجتماعي مع إشعار عربي
+  async function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) {
+      await navigator.clipboard.writeText(text);
+      return;
+    }
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand("copy");
+    document.body.removeChild(ta);
+  }
+
+  document.querySelectorAll("[data-copy-url]").forEach((btn) => {
+    btn.addEventListener("click", async () => {
+      const url = btn.getAttribute("data-copy-url");
+      const label = btn.getAttribute("data-copy-label") || "الحساب";
+      try {
+        await copyText(url);
+        showToast(`تم نسخ رابط ${label} بنجاح!`);
+      } catch {
+        showToast(`تعذر نسخ رابط ${label}، يمكنك فتح الحساب مباشرة.`);
       }
-      showToast(`يمكنك إرسال رسالتك عبر النموذج للتواصل عبر ${channel}`);
     });
   });
 
