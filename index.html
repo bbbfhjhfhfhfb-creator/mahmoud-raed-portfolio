@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>محمود رائد — مطوّر تطبيقات فلاتر والذكاء الاصطناعي</title>
+  <meta
+    name="description"
+    content="الموقع الشخصي للمطوّر محمود رائد، متخصص في تطوير تطبيقات الهواتف باستخدام فلاتر ودمج تقنيات الذكاء الاصطناعي لصناعة حلول رقمية مبتكرة."
+  />
+  <meta name="theme-color" content="#050b14" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- خلفية زخرفية هندسية مستوحاة من الشهادة -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-glow ambient-glow-top"></div>
+    <div class="ambient-glow ambient-glow-mid"></div>
+    <div class="ambient-glow ambient-glow-bottom"></div>
+    <svg class="geometric-pattern" viewBox="0 0 800 800" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <pattern id="islamic-geo" width="120" height="120" patternUnits="userSpaceOnUse">
+          <path
+            d="M60 8 L74 34 L104 34 L82 54 L90 84 L60 68 L30 84 L38 54 L16 34 L46 34 Z"
+            fill="none"
+            stroke="rgba(16, 185, 129, 0.055)"
+            stroke-width="0.9"
+          />
+          <polygon
+            points="60,2 118,60 60,118 2,60"
+            fill="none"
+            stroke="rgba(148, 163, 184, 0.032)"
+            stroke-width="0.7"
+          />
+        </pattern>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#islamic-geo)" />
+    </svg>
+  </div>
+
+  <!-- شريط التنقل الرئيسي -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="محمود رائد — العودة إلى الرئيسية">
+        <span class="brand-mark" aria-hidden="true">م</span>
+        <span class="brand-name">محمود رائد</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="التنقل الرئيسي">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">الرئيسية</a></li>
+          <li><a href="#about" class="nav-link">من أنا</a></li>
+          <li><a href="#skills" class="nav-link">مهاراتي</a></li>
+          <li><a href="#certificates" class="nav-link">شهاداتي</a></li>
+          <li><a href="#projects" class="nav-link">مشاريعي</a></li>
+          <li><a href="#goals" class="nav-link">أهدافي</a></li>
+          <li><a href="#contact" class="nav-link nav-cta">تواصل معي</a></li>
+        </ul>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="فتح القائمة"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+      >
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+      </button>
+    </div>
+
+    <!-- قائمة الهاتف -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <nav aria-label="قائمة الجوال">
+        <ul class="mobile-nav-list">
+          <li><a href="#home" class="mobile-nav-link">الرئيسية</a></li>
+          <li><a href="#about" class="mobile-nav-link">من أنا</a></li>
+          <li><a href="#skills" class="mobile-nav-link">مهاراتي</a></li>
+          <li><a href="#certificates" class="mobile-nav-link">شهاداتي</a></li>
+          <li><a href="#projects" class="mobile-nav-link">مشاريعي</a></li>
+          <li><a href="#goals" class="mobile-nav-link">أهدافي</a></li>
+          <li><a href="#contact" class="mobile-nav-link mobile-nav-cta">تواصل معي</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- القسم الأول: الصفحة الرئيسية -->
+    <section class="hero-section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="kicker">
+            <span class="kicker-line" aria-hidden="true"></span>
+            <span>مطوّر تطبيقات فلاتر والذكاء الاصطناعي</span>
+          </div>
+
+          <h1 class="hero-title">محمود رائد</h1>
+
+          <p class="hero-subtitle">
+            أبني تطبيقات هواتف ذكية تجمع بين سرعة الأداء وجمال الواجهات العربية، وأدمج قدرات
+            الذكاء الاصطناعي لتحويل الأفكار الطموحة إلى تجارب رقمية عملية ومؤثرة.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary" id="hero-projects-btn">
+              <span>استعرض مشاريعي</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M19 12H5M12 5l-7 7 7 7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary" id="hero-contact-btn">
+              <span>تواصل معي</span>
+            </a>
+          </div>
+
+          <div class="hero-metrics" aria-label="إنجازات سريعة">
+            <div class="metric-item">
+              <strong class="metric-value">30</strong>
+              <span class="metric-label">محاضرة تدريبية</span>
+            </div>
+            <span class="metric-divider" aria-hidden="true"></span>
+            <div class="metric-item">
+              <strong class="metric-value metric-gold">98</strong>
+              <span class="metric-label">تقييم التميز</span>
+            </div>
+            <span class="metric-divider" aria-hidden="true"></span>
+            <div class="metric-item">
+              <strong class="metric-value">2</strong>
+              <span class="metric-label">شهادتان معتمدتان</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal reveal-delay-1">
+          <div class="portrait-frame">
+            <div class="portrait-ring" aria-hidden="true"></div>
+            <div class="portrait-card">
+              <img
+                src="assets/mahmoud-profile.jpg"
+                alt="الصورة الشخصية للمطوّر محمود رائد"
+                class="portrait-img"
+                width="768"
+                height="1024"
+              />
+              <div class="portrait-scrim" aria-hidden="true"></div>
+              <div class="portrait-caption">
+                <span class="portrait-caption-name">محمود رائد</span>
+                <span class="portrait-caption-role">تطوير التطبيقات والذكاء الاصطناعي</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-hint" aria-label="الانتقال إلى قسم من أنا">
+        <span class="scroll-hint-line" aria-hidden="true"></span>
+        <span>اكتشف المزيد</span>
+      </a>
+    </section>
+
+    <!-- القسم الثاني: من أنا -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="kicker">
+            <span class="kicker-line" aria-hidden="true"></span>
+            <span>نبذة شخصية</span>
+          </div>
+          <h2 class="section-title">من أنا</h2>
+        </div>
+
+        <div class="about-grid">
+          <article class="about-story glass-surface reveal">
+            <p class="lead-text">
+              أنا <strong>محمود رائد</strong>، مطوّر شغوف بعالم البرمجة وتطوير تطبيقات الهواتف
+              الذكية، أؤمن بأن التقنية الحديثة تكون أكثر قيمة عندما تُقدَّم بواجهة بسيطة وأداء سلس
+              يخدم الإنسان في حياته اليومية.
+            </p>
+            <p>
+              أركز اهتمامي على بناء تطبيقات عالية الجودة باستخدام <strong>فلاتر</strong> ولغة
+              <strong>دارت</strong>، مع شغف عميق باستكشاف تطبيقات <strong>الذكاء الاصطناعي</strong>
+              وتكاملها داخل الحلول البرمجية الحديثة لإنتاج تجارب ذكية وقابلة للتطوير.
+            </p>
+            <p>
+              أسعى باستمرار إلى تطوير مهاراتي عبر التدريب العملي والتجربة المستمرة، وتحليل المشكلات
+              البرمجية بأسلوب منهجي منظم يضمن الوصول إلى حلول أنيقة وموثوقة.
+            </p>
+          </article>
+
+          <div class="pillars-stack reveal reveal-delay-1">
+            <div class="pillar-card glass-surface">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="7" y="2" width="10" height="20" rx="2.5" />
+                  <path d="M11 18h2" stroke-linecap="round" />
+                </svg>
+              </div>
+              <div class="pillar-text">
+                <h3>تجارب محمولة سلسة</h3>
+                <p>تصميم وبرمجة تطبيقات سريعة الاستجابة تدعم اللغة العربية والاتجاه من اليمين إلى اليسار بإتقان.</p>
+              </div>
+            </div>
+
+            <div class="pillar-card glass-surface">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 3l2.2 5.2L19.5 10l-5.3 1.8L12 17l-2.2-5.2L4.5 10l5.3-1.8L12 3z" stroke-linejoin="round" />
+                  <path d="M19 16l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8.8-2z" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div class="pillar-text">
+                <h3>دمج الذكاء الاصطناعي</h3>
+                <p>توظيف أدوات ونماذج الذكاء الاصطناعي لتقديم مزايا تفاعلية ذكية ترفع من كفاءة التطبيقات.</p>
+              </div>
+            </div>
+
+            <div class="pillar-card glass-surface">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M4 19l5-5 4 4 7-9" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M15 9h5v5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div class="pillar-text">
+                <h3>تعلّم وتطوير مستمر</h3>
+                <p>مواكبة أحدث التقنيات البرمجية وتحويل المعرفة النظرية إلى مشاريع عملية قابلة للاستخدام.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- القسم الثالث: مهاراتي -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="kicker">
+            <span class="kicker-line" aria-hidden="true"></span>
+            <span>الخبرات التقنية</span>
+          </div>
+          <h2 class="section-title">مهاراتي</h2>
+          <p class="section-desc">
+            مجموعة متكاملة من المهارات التي أعتمد عليها في تحويل الأفكار إلى تطبيقات حديثة ومتقنة.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card glass-surface reveal">
+            <div class="skill-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="6" y="2" width="12" height="20" rx="3" />
+                  <path d="M10 18h4" stroke-linecap="round" />
+                  <path d="M9.5 7.5h5M9.5 11h3" stroke-linecap="round" />
+                </svg>
+              </div>
+              <span class="skill-percent">94%</span>
+            </div>
+            <h3>تطوير تطبيقات الهواتف</h3>
+            <p>بناء تطبيقات متكاملة تعمل بكفاءة عالية على مختلف الأجهزة مع مراعاة سرعة الأداء وتنظيم الشيفرة البرمجية.</p>
+            <div class="skill-bar" role="progressbar" aria-valuenow="94" aria-valuemin="0" aria-valuemax="100" aria-label="مستوى تطوير تطبيقات الهواتف">
+              <span class="skill-bar-fill" data-level="94%"></span>
+            </div>
+          </article>
+
+          <article class="skill-card glass-surface reveal reveal-delay-1">
+            <div class="skill-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M14.5 3L5 12.5l3 3L20.5 3h-6z" stroke-linejoin="round" />
+                  <path d="M10.5 18L14 21.5h6l-6.5-6.5L10.5 18z" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <span class="skill-percent">95%</span>
+            </div>
+            <h3>فلاتر</h3>
+            <p>تطوير واجهات مرنة وجذابة عبر إطار العمل فلاتر، وبناء مكونات قابلة لإعادة الاستخدام مع انتقالات انسيابية.</p>
+            <div class="skill-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100" aria-label="مستوى فلاتر">
+              <span class="skill-bar-fill" data-level="95%"></span>
+            </div>
+          </article>
+
+          <article class="skill-card glass-surface reveal reveal-delay-2">
+            <div class="skill-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M8 7l-5 5 5 5" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M16 7l5 5-5 5" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M14 4l-4 16" stroke-linecap="round" />
+                </svg>
+              </div>
+              <span class="skill-percent">92%</span>
+            </div>
+            <h3>لغة دارت</h3>
+            <p>كتابة شيفرة برمجية واضحة ومنظمة باستخدام البرمجة كائنية التوجه والعمليات غير المتزامنة وإدارة الحالة.</p>
+            <div class="skill-bar" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100" aria-label="مستوى لغة دارت">
+              <span class="skill-bar-fill" data-level="92%"></span>
+            </div>
+          </article>
+
+          <article class="skill-card glass-surface reveal">
+            <div class="skill-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="12" cy="12" r="3" />
+                  <path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.2 2.2M16.2 16.2l2.2 2.2M18.4 5.6l-2.2 2.2M7.8 16.2l-2.2 2.2" stroke-linecap="round" />
+                </svg>
+              </div>
+              <span class="skill-percent">89%</span>
+            </div>
+            <h3>الذكاء الاصطناعي</h3>
+            <p>دمج تقنيات الذكاء الاصطناعي والنماذج الذكية داخل تطبيقات الهواتف لتحليل البيانات وتقديم اقتراحات تفاعلية.</p>
+            <div class="skill-bar" role="progressbar" aria-valuenow="89" aria-valuemin="0" aria-valuemax="100" aria-label="مستوى الذكاء الاصطناعي">
+              <span class="skill-bar-fill" data-level="89%"></span>
+            </div>
+          </article>
+
+          <article class="skill-card glass-surface reveal reveal-delay-1">
+            <div class="skill-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="3" y="4" width="18" height="16" rx="2.5" />
+                  <path d="M3 9h18M9 9v11" />
+                </svg>
+              </div>
+              <span class="skill-percent">90%</span>
+            </div>
+            <h3>تصميم واجهات المستخدم</h3>
+            <p>بناء واجهات أنيقة ومتناسقة تراعي التباين اللوني والتسلسل البصري وتوفر تجربة مريحة وسهلة الاستخدام.</p>
+            <div class="skill-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="مستوى تصميم واجهات المستخدم">
+              <span class="skill-bar-fill" data-level="90%"></span>
+            </div>
+          </article>
+
+          <article class="skill-card glass-surface reveal reveal-delay-2">
+            <div class="skill-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M9 18h6M10 21h4" stroke-linecap="round" />
+                  <path d="M12 3a6 6 0 0 0-3.5 10.9c.7.5 1 1.2 1 2.1h5c0-.9.3-1.6 1-2.1A6 6 0 0 0 12 3z" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <span class="skill-percent">93%</span>
+            </div>
+            <h3>حل المشكلات البرمجية</h3>
+            <p>تفكيك التحديات التقنية إلى خطوات واضحة، وتحليل الأسباب الجذرية للأخطاء والوصول إلى حلول فعالة ومستدامة.</p>
+            <div class="skill-bar" role="progressbar" aria-valuenow="93" aria-valuemin="0" aria-valuemax="100" aria-label="مستوى حل المشكلات البرمجية">
+              <span class="skill-bar-fill" data-level="93%"></span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- القسم الرابع: شهاداتي -->
+    <section class="section" id="certificates">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="kicker">
+            <span class="kicker-line" aria-hidden="true"></span>
+            <span>الاعتماد والتدريب</span>
+          </div>
+          <h2 class="section-title">شهاداتي</h2>
+          <p class="section-desc">
+            شهادات تدريبية موثقة تعكس التزامي بالتعلّم العملي وتطوير المهارات في التقنيات الحديثة.
+          </p>
+        </div>
+
+        <!-- الشهادة الرئيسية: فلاتر والذكاء الاصطناعي -->
+        <article class="cert-featured glass-surface reveal">
+          <button
+            type="button"
+            class="cert-image-btn"
+            data-lightbox-src="assets/cert-flutter-ai.jpg"
+            data-lightbox-title="شهادة تطوير التطبيقات باستخدام فلاتر والذكاء الاصطناعي"
+            aria-label="تكبير صورة شهادة تطوير التطبيقات باستخدام فلاتر والذكاء الاصطناعي"
+          >
+            <img
+              src="assets/cert-flutter-ai.jpg"
+              alt="شهادة إنجاز محمود رائد في برنامج تطوير التطبيقات باستخدام فلاتر والذكاء الاصطناعي"
+              class="cert-img"
+              width="1024"
+              height="708"
+            />
+            <span class="cert-zoom-hint">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="7" />
+                <path d="M21 21l-4.3-4.3M11 8v6M8 11h6" stroke-linecap="round" />
+              </svg>
+              <span>عرض الشهادة بالحجم الكامل</span>
+            </span>
+          </button>
+
+          <div class="cert-details">
+            <div class="cert-badge-row">
+              <span class="cert-category">الشهادة الرئيسية</span>
+              <span class="cert-score-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M12 2l2.9 5.9L21 8.8l-4.5 4.4 1.1 6.3L12 16.5l-5.6 3 1.1-6.3L3 8.8l6.1-.9L12 2z" stroke-linejoin="round" />
+                </svg>
+                <span>التقييم: 98</span>
+              </span>
+            </div>
+
+            <h3 class="cert-title">تطوير التطبيقات باستخدام فلاتر والذكاء الاصطناعي</h3>
+            <p class="cert-summary">
+              شهادة إنجاز تثبت إتقان الجوانب العملية في تطوير تطبيقات الهواتف الذكية باستخدام
+              فلاتر، ودمج تقنيات الذكاء الاصطناعي ضمن حلول برمجية حديثة جاهزة للتنفيذ.
+            </p>
+
+            <dl class="cert-meta-grid">
+              <div class="cert-meta-item">
+                <dt>اسم البرنامج</dt>
+                <dd>تطوير التطبيقات باستخدام فلاتر والذكاء الاصطناعي</dd>
+              </div>
+              <div class="cert-meta-item">
+                <dt>مدة التدريب</dt>
+                <dd>30 محاضرة</dd>
+              </div>
+              <div class="cert-meta-item">
+                <dt>نوع التدريب</dt>
+                <dd>إلكتروني</dd>
+              </div>
+              <div class="cert-meta-item">
+                <dt>التقييم</dt>
+                <dd class="gold-text">98</dd>
+              </div>
+              <div class="cert-meta-item cert-meta-wide">
+                <dt>المدرب</dt>
+                <dd>حسوني الراوي</dd>
+              </div>
+            </dl>
+          </div>
+        </article>
+
+        <!-- شهادة إضافية مرفوعة: مبادئ التشفير -->
+        <article class="cert-secondary glass-surface reveal reveal-delay-1">
+          <button
+            type="button"
+            class="cert-thumb-btn"
+            data-lightbox-src="assets/cert-encryption.jpg"
+            data-lightbox-title="شهادة إتمام دورة مبادئ التشفير — منصة سطر، أكاديمية طويق"
+            aria-label="تكبير صورة شهادة مبادئ التشفير"
+          >
+            <img
+              src="assets/cert-encryption.jpg"
+              alt="شهادة إتمام دورة مبادئ التشفير للمطوّر محمود رائد من منصة سطر"
+              class="cert-thumb-img"
+              width="1024"
+              height="708"
+            />
+          </button>
+
+          <div class="cert-secondary-body">
+            <span class="cert-category-subtle">شهادة إضافية</span>
+            <h3>مبادئ التشفير</h3>
+            <p>
+              شهادة إتمام دورة تدريبية مقدمة من منصة سطر للتعليم الإلكتروني في أكاديمية طويق،
+              تعزز الأساسيات الأمنية لحماية البيانات في التطبيقات الحديثة.
+            </p>
+            <ul class="cert-inline-meta">
+              <li><strong>المستوى:</strong> مبتدئ</li>
+              <li><strong>المدة:</strong> ساعتان</li>
+              <li><strong>تاريخ الإصدار:</strong> 2026-12-23</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- القسم الخامس: مشاريعي -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="kicker">
+            <span class="kicker-line" aria-hidden="true"></span>
+            <span>نماذج الأعمال</span>
+          </div>
+          <h2 class="section-title">مشاريعي</h2>
+          <p class="section-desc">
+            مجموعة من الأفكار والتطبيقات التي تجمع بين تقنيات فلاتر والذكاء الاصطناعي وتصميم الواجهات الحديثة.
+          </p>
+        </div>
+
+        <!-- أزرار تصفية المشاريع -->
+        <div class="filter-bar reveal" role="tablist" aria-label="تصفية المشاريع حسب المجال">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">الكل</button>
+          <button type="button" class="filter-btn" data-filter="flutter" role="tab" aria-selected="false">فلاتر</button>
+          <button type="button" class="filter-btn" data-filter="ai" role="tab" aria-selected="false">الذكاء الاصطناعي</button>
+          <button type="button" class="filter-btn" data-filter="ui" role="tab" aria-selected="false">تصميم واجهات</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <article class="project-card glass-surface reveal" data-categories="flutter ai">
+            <div class="project-media">
+              <img
+                src="assets/project-smart-study.jpg"
+                alt="واجهة تطبيق مساعد دراسي ذكي"
+                loading="lazy"
+                width="1344"
+                height="756"
+              />
+            </div>
+            <div class="project-body">
+              <h3>مساعد دراسي ذكي</h3>
+              <p>
+                تطبيق هاتف مدعوم بالذكاء الاصطناعي يساعد الطلاب على تلخيص المحاضرات، وتنظيم خطط
+                المراجعة، وطرح الأسئلة التفاعلية بالعربية.
+              </p>
+              <div class="tag-list">
+                <span class="tag">فلاتر</span>
+                <span class="tag">دارت</span>
+                <span class="tag">الذكاء الاصطناعي</span>
+              </div>
+              <button
+                type="button"
+                class="project-detail-btn"
+                data-project="study"
+              >
+                <span>عرض التفاصيل</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M19 12H5M12 5l-7 7 7 7" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card glass-surface reveal reveal-delay-1" data-categories="flutter ui">
+            <div class="project-media">
+              <img
+                src="assets/project-health-tracker.jpg"
+                alt="واجهة تطبيق راصد الصحة واللياقة"
+                loading="lazy"
+                width="1344"
+                height="756"
+              />
+            </div>
+            <div class="project-body">
+              <h3>راصد الصحة واللياقة</h3>
+              <p>
+                تطبيق عصري لمتابعة العادات اليومية والنشاط البدني، مع مؤشرات بصرية واضحة وإحصائيات
+                هادئة تحفّز على الاستمرارية.
+              </p>
+              <div class="tag-list">
+                <span class="tag">فلاتر</span>
+                <span class="tag">تصميم واجهات</span>
+                <span class="tag">قواعد بيانات</span>
+              </div>
+              <button
+                type="button"
+                class="project-detail-btn"
+                data-project="health"
+              >
+                <span>عرض التفاصيل</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M19 12H5M12 5l-7 7 7 7" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card glass-surface reveal" data-categories="ai flutter">
+            <div class="project-media">
+              <img
+                src="assets/project-text-analyzer.jpg"
+                alt="واجهة تطبيق محلل وقارئ النصوص الذكي"
+                loading="lazy"
+                width="1344"
+                height="756"
+              />
+            </div>
+            <div class="project-body">
+              <h3>محلل وقارئ النصوص الذكي</h3>
+              <p>
+                أداة محمولة لقراءة النصوص الطويلة وتحليلها وتبسيط المصطلحات المعقدة بدقة عالية
+                ودعم متكامل للغة العربية.
+              </p>
+              <div class="tag-list">
+                <span class="tag">الذكاء الاصطناعي</span>
+                <span class="tag">فلاتر</span>
+                <span class="tag">معالجة اللغة</span>
+              </div>
+              <button
+                type="button"
+                class="project-detail-btn"
+                data-project="analyzer"
+              >
+                <span>عرض التفاصيل</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M19 12H5M12 5l-7 7 7 7" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card glass-surface reveal reveal-delay-1" data-categories="ui flutter">
+            <div class="project-media">
+              <img
+                src="assets/project-task-manager.jpg"
+                alt="واجهة تطبيق مدير المهام والأولويات"
+                loading="lazy"
+                width="1344"
+                height="756"
+              />
+            </div>
+            <div class="project-body">
+              <h3>مدير المهام والأولويات</h3>
+              <p>
+                تجربة تنظيم يومية ذكية تساعد على ترتيب الأولويات ومتابعة الجداول الزمنية بواجهة
+                داكنة مريحة للعين.
+              </p>
+              <div class="tag-list">
+                <span class="tag">فلاتر</span>
+                <span class="tag">تصميم واجهات</span>
+                <span class="tag">إدارة الحالة</span>
+              </div>
+              <button
+                type="button"
+                class="project-detail-btn"
+                data-project="tasks"
+              >
+                <span>عرض التفاصيل</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M19 12H5M12 5l-7 7 7 7" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- القسم السادس: أهدافي -->
+    <section class="section" id="goals">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="kicker">
+            <span class="kicker-line" aria-hidden="true"></span>
+            <span>الرؤية والطموح</span>
+          </div>
+          <h2 class="section-title">أهدافي</h2>
+          <p class="section-desc">
+            أطمح إلى أن أكون مطوّراً محترفاً يترك أثراً حقيقياً عبر بناء تطبيقات مبتكرة مدعومة
+            بالذكاء الاصطناعي تخدم المستخدم العربي وترتقي بجودة المنتجات الرقمية.
+          </p>
+        </div>
+
+        <div class="goals-grid">
+          <article class="goal-card glass-surface reveal">
+            <span class="goal-number">01</span>
+            <h3>الاحتراف الهندسي</h3>
+            <p>
+              ترسيخ الممارسات الهندسية المتقدمة في تطوير تطبيقات فلاتر ولغة دارت، وبناء بنية
+              برمجية نظيفة قابلة للتوسع والصيانة طويلة الأمد.
+            </p>
+          </article>
+
+          <article class="goal-card glass-surface reveal reveal-delay-1">
+            <span class="goal-number">02</span>
+            <h3>ابتكار تطبيقات ذكية</h3>
+            <p>
+              تصميم وإطلاق تطبيقات عربية عملية توظف الذكاء الاصطناعي في التعليم والإنتاجية
+              وتبسيط المهام اليومية بأسلوب ذكي وممتع.
+            </p>
+          </article>
+
+          <article class="goal-card glass-surface reveal reveal-delay-2">
+            <span class="goal-number">03</span>
+            <h3>صناعة أثر مجتمعي</h3>
+            <p>
+              المشاركة في بناء مشاريع تقنية ذات قيمة ملموسة، ومواصلة التعلّم ومشاركة المعرفة مع
+              مجتمع المطوّرين العرب.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- القسم السابع: تواصل معي -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info reveal">
+            <div class="kicker">
+              <span class="kicker-line" aria-hidden="true"></span>
+              <span>لنتعاون معاً</span>
+            </div>
+            <h2 class="section-title">تواصل معي</h2>
+            <p class="contact-lead">
+              هل لديك فكرة تطبيق مبتكرة أو فرصة تعاون أو ترغب في مناقشة مشروع يجمع بين فلاتر
+              والذكاء الاصطناعي؟ يسعدني التواصل معك.
+            </p>
+
+            <div class="social-grid">
+              <a href="#contact-form" class="social-btn" data-channel="البريد الإلكتروني">
+                <span class="social-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <rect x="3" y="5" width="18" height="14" rx="2.5" />
+                    <path d="M3.5 6.5l8.5 6 8.5-6" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <span class="social-text">
+                  <strong>البريد الإلكتروني</strong>
+                  <small>راسلني مباشرة</small>
+                </span>
+              </a>
+
+              <a href="#contact-form" class="social-btn" data-channel="واتساب">
+                <span class="social-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5z" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <span class="social-text">
+                  <strong>واتساب</strong>
+                  <small>محادثة فورية</small>
+                </span>
+              </a>
+
+              <a href="#contact-form" class="social-btn" data-channel="تيليجرام">
+                <span class="social-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M21 4L3 11l6.5 2.5L18 7l-5.5 8L19 20l2-16z" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <span class="social-text">
+                  <strong>تيليجرام</strong>
+                  <small>تواصل سريع</small>
+                </span>
+              </a>
+
+              <a href="#contact-form" class="social-btn" data-channel="جيت هب">
+                <span class="social-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <span class="social-text">
+                  <strong>جيت هب</strong>
+                  <small>المستودعات البرمجية</small>
+                </span>
+              </a>
+
+              <a href="#contact-form" class="social-btn" data-channel="لينكد إن">
+                <span class="social-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <rect x="3" y="3" width="18" height="18" rx="3" />
+                    <path d="M8 11v5M8 8v.01M12 16v-5c0-1.1.9-2 2-2s2 .9 2 2v5" stroke-linecap="round" />
+                  </svg>
+                </span>
+                <span class="social-text">
+                  <strong>لينكد إن</strong>
+                  <small>الحساب المهني</small>
+                </span>
+              </a>
+
+              <a href="#contact-form" class="social-btn" data-channel="إنستغرام">
+                <span class="social-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <rect x="3" y="3" width="18" height="18" rx="5" />
+                    <circle cx="12" cy="12" r="4" />
+                    <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none" />
+                  </svg>
+                </span>
+                <span class="social-text">
+                  <strong>إنستغرام</strong>
+                  <small>أحدث الأعمال</small>
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form glass-surface reveal reveal-delay-1" id="contact-form" novalidate>
+            <h3>أرسل رسالة مباشرة</h3>
+            <div class="form-group">
+              <label for="sender-name">الاسم الكامل</label>
+              <input
+                type="text"
+                id="sender-name"
+                name="name"
+                placeholder="اكتب اسمك الكامل"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="sender-email">البريد الإلكتروني</label>
+              <input
+                type="email"
+                id="sender-email"
+                name="email"
+                placeholder="اكتب بريدك الإلكتروني للتواصل"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="sender-subject">موضوع الرسالة</label>
+              <input
+                type="text"
+                id="sender-subject"
+                name="subject"
+                placeholder="تعاون في مشروع أو استفسار"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="sender-message">الرسالة</label>
+              <textarea
+                id="sender-message"
+                name="message"
+                rows="4"
+                placeholder="اكتب تفاصيل رسالتك هنا..."
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>إرسال الرسالة</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 4L3 11l6.5 2.5L18 7l-5.5 8L19 20l2-16z" stroke-linejoin="round" />
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- التذييل -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark brand-mark-sm" aria-hidden="true">م</span>
+        <span>محمود رائد — جميع الحقوق محفوظة © 2026</span>
+      </div>
+      <a href="#home" class="back-top-btn" aria-label="العودة إلى أعلى الصفحة">
+        <span>إلى الأعلى</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M12 19V5M5 12l7-7 7 7" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- نافذة تكبير الشهادات -->
+  <div class="modal-overlay" id="lightbox-modal" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="modal-card modal-lightbox">
+      <div class="modal-head">
+        <h3 id="lightbox-title">عرض الشهادة</h3>
+        <button type="button" class="modal-close" id="lightbox-close" aria-label="إغلاق نافذة الشهادة">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+    </div>
+  </div>
+
+  <!-- نافذة تفاصيل المشروع -->
+  <div class="modal-overlay" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="project-modal-title" hidden>
+    <div class="modal-card modal-project">
+      <div class="modal-head">
+        <h3 id="project-modal-title">تفاصيل المشروع</h3>
+        <button type="button" class="modal-close" id="project-modal-close" aria-label="إغلاق تفاصيل المشروع">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+      <div class="project-modal-content">
+        <div class="project-modal-img-wrap">
+          <img id="project-modal-img" src="" alt="" />
+        </div>
+        <p id="project-modal-desc" class="project-modal-desc"></p>
+        <h4>أبرز المزايا</h4>
+        <ul id="project-modal-features" class="project-features-list"></ul>
+        <h4>التقنيات المستخدمة</h4>
+        <div id="project-modal-tags" class="tag-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- إشعار منبثق -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
