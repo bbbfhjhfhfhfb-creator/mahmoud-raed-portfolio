@@ -1240,7 +1240,159 @@ textarea {
   color: var(--text-primary);
 }
 
-/* القسم الخامس: مشاريعي */
+/* القسم الخامس: مشاريعي + بطاقة متجر التطبيقات المميزة */
+.store-showcase {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 2rem;
+  align-items: center;
+  padding: 2rem 2.2rem;
+  margin-bottom: 2.6rem;
+  border-color: rgba(16, 185, 129, 0.34);
+  background: linear-gradient(
+    135deg,
+    rgba(12, 34, 42, 0.9) 0%,
+    rgba(9, 20, 38, 0.88) 58%,
+    rgba(6, 15, 28, 0.92) 100%
+  );
+  box-shadow: 0 22px 54px -26px rgba(16, 185, 129, 0.32),
+    inset 0 1px 0 rgba(52, 211, 153, 0.16);
+}
+
+.store-showcase:hover {
+  border-color: rgba(52, 211, 153, 0.55);
+  transform: translateY(-3px);
+}
+
+.store-showcase-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.store-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  align-self: flex-start;
+  padding: 0.32rem 0.9rem;
+  border-radius: var(--radius-pill);
+  background: rgba(16, 185, 129, 0.14);
+  border: 1px solid rgba(52, 211, 153, 0.36);
+  color: var(--emerald-bright);
+  font-family: var(--font-display);
+  font-size: 0.84rem;
+  font-weight: 800;
+}
+
+.store-badge svg {
+  width: 15px;
+  height: 15px;
+}
+
+.store-showcase-content h3 {
+  font-family: var(--font-display);
+  font-size: clamp(1.42rem, 2.5vw, 1.9rem);
+  font-weight: 900;
+  color: var(--text-primary);
+  line-height: 1.32;
+}
+
+.store-showcase-content p {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.84;
+  max-width: 600px;
+}
+
+.store-showcase-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 0.35rem;
+}
+
+.store-apps-panel {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.store-app-chip {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+  padding: 1rem 1.15rem;
+  border-radius: var(--radius-md);
+  background: rgba(5, 12, 24, 0.78);
+  border: 1px solid var(--border-subtle);
+  transition: border-color 0.25s ease, transform 0.25s var(--ease-smooth);
+}
+
+.store-app-chip:hover {
+  border-color: var(--border-emerald);
+  transform: translateX(-3px);
+}
+
+.store-app-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  background: var(--emerald-soft);
+  border: 1px solid rgba(16, 185, 129, 0.28);
+  color: var(--emerald-bright);
+}
+
+.store-app-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.store-app-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-width: 0;
+}
+
+.store-app-info strong {
+  font-family: var(--font-display);
+  font-size: 0.98rem;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.store-app-info span {
+  font-size: 0.84rem;
+  color: var(--emerald-bright);
+  font-weight: 600;
+}
+
+.hero-social-pill.is-store {
+  border-color: rgba(16, 185, 129, 0.36);
+  background: rgba(16, 185, 129, 0.12);
+  color: var(--emerald-bright);
+}
+
+.hero-social-pill.is-store:hover {
+  border-color: var(--emerald-bright);
+  background: rgba(16, 185, 129, 0.22);
+  color: #ecfdf5;
+}
+
+.account-card.is-store .account-icon {
+  background: rgba(16, 185, 129, 0.16);
+  border-color: rgba(52, 211, 153, 0.38);
+  color: var(--emerald-bright);
+}
+
+.account-card.is-store:hover {
+  border-color: rgba(52, 211, 153, 0.55);
+}
+
 .filter-bar {
   display: flex;
   flex-wrap: wrap;
@@ -1985,7 +2137,8 @@ textarea {
   }
 
   .cert-featured,
-  .contact-layout {
+  .contact-layout,
+  .store-showcase {
     grid-template-columns: 1fr;
   }
 
@@ -2071,7 +2224,8 @@ textarea {
 
   .about-story,
   .cert-featured,
-  .contact-form {
+  .contact-form,
+  .store-showcase {
     padding: 1.35rem;
   }
 
